@@ -68,6 +68,35 @@ You bring your own audio sources by dropping self-contained service modules into
    python zms2.py
    ```
 
+### Example systemd service
+
+To run ZMS2 as a background service (`/etc/systemd/system/zms2.service`):
+
+```ini
+[Unit]
+Description=ZazzBot Music Suite 2.0 (ZMS2)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/path/to/zms2
+ExecStart=/path/to/zms2/venv/bin/python /path/to/zms2/zms2.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Enable and start it:
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable --now zms2.service
+```
+
 ## Core Commands
 
 | Command | Aliases | Description |
