@@ -1,0 +1,6 @@
+{
+  "token": "YOUR_DISCORD_BOT_TOKEN",
+  "owner_id": 0,
+  "command_prefix": "!",
+  "log_level": "INFO"
+}

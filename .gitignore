@@ -1,0 +1,23 @@
+# ZMS2 secrets and local configuration
+config/config.json
+credentials.json
+
+# User-installed service modules (kept separate from core)
+services/*
+!services/.gitkeep
+
+# Python runtime artifacts
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
