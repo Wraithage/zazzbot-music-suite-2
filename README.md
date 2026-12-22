@@ -1,4 +1,4 @@
-# ZazzBot Music Suite 2.0 (ZMS2)
+# ZazzBot Music Suite 2 (ZMS2)
 
 Version: `0.30.7`
 
